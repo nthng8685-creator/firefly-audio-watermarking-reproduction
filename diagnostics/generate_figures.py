@@ -159,9 +159,9 @@ def make_fig2():
 
     series = [
         ("论文报告 (Table 3)", paper, "#1e3a8a"),
-        ("v1 基线 (α→1e-4, 8→4→8)", v1, "#94a3b8"),
-        ("v2 Firefly 5种子 (α→1e-4, 8→16→8)", v2_ff, "#f59e0b"),
-        ("v2 固定 α (21 dB 嵌入, 因果HPF)", v2_fix, "#0d9488"),
+        ("初版基线 (α→1e-4, 8→4→8)", v1, "#94a3b8"),
+        ("改进协议 5种子 (8→16→8)", v2_ff, "#f59e0b"),
+        ("固定 21 dB 对照 (因果HPF)", v2_fix, "#0d9488"),
     ]
 
     n_g = len(attacks)
@@ -192,7 +192,7 @@ def make_fig2():
 
     # Legend
     ly = H_svg - 34
-    lx_positions = [75, 245, 455, 710]
+    lx_positions = [75, 240, 470, 695]
     for (name, _, color), lx in zip(series, lx_positions):
         elems.append(f'<rect x="{lx}" y="{ly-10}" width="14" height="12" fill="{color}" rx="2"/>')
         elems.append(txt(lx + 20, ly, name, 11, "normal", "#1f2937", "start"))
@@ -224,11 +224,11 @@ def make_fig3():
     ]
     music_items = [
         ("musdb18", "A", "A FlippSample", 0.0),
-        ("musdb18", "A2", "A2 BitChanger", None),
+        ("musdb18", "A2", "对照 BitChanger", None),
         ("musdb18", "H", "H RC Highpass", 0.0),
         ("musdb18", "J", "J Smooth 1", 0.0),
         ("musdb18", "O", "O ZeroCross 1000", 0.0),
-        ("musdb18", "O2", "O2 ZeroCross 300", None),
+        ("musdb18", "O2", "对照 ZeroCross 300", None),
     ]
 
     W_svg, H_svg = 1040, 500
@@ -303,16 +303,14 @@ def make_fig3():
     # Shared legend
     ly = H_svg - 26
     legend = [
-        ("论文报告值", "#1e3a8a"),
-        ("v1 基线（帧重选，单种子）", "#94a3b8"),
-        ("v2 Firefly 5种子（帧重选）", "#f59e0b"),
-        ("v2 Firefly 5种子（存储帧位置，主列）", "#0d9488"),
+        ("论文报告值", "#1e3a8a", 85),
+        ("初版基线（帧重选，单种子）", "#94a3b8", 225),
+        ("改进协议 5种子（帧重选）", "#f59e0b", 480),
+        ("改进协议 5种子（存储帧位置）", "#0d9488", 725),
     ]
-    lx = 110
-    for name, color in legend:
+    for name, color, lx in legend:
         elems.append(f'<rect x="{lx}" y="{ly-10}" width="14" height="12" fill="{color}" rx="2"/>')
         elems.append(txt(lx + 20, ly, name, 11.5, "normal", "#1f2937", "start"))
-        lx += 225 if "5种子（存储" not in name else 260
 
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W_svg}" height="{H_svg}" viewBox="0 0 {W_svg} {H_svg}">\n' + "\n".join(elems) + "\n</svg>"
     save_svg_and_png("fig3_robustness_ber", svg)

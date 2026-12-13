@@ -88,12 +88,12 @@
 <text x="887.3" y="410.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2937" text-anchor="middle" >K MP3 128k</text>
 <rect x="75" y="436" width="14" height="12" fill="#1e3a8a" rx="2"/>
 <text x="95.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >论文报告 (Table 3)</text>
-<rect x="245" y="436" width="14" height="12" fill="#94a3b8" rx="2"/>
-<text x="265.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >v1 基线 (α→1e-4, 8→4→8)</text>
-<rect x="455" y="436" width="14" height="12" fill="#f59e0b" rx="2"/>
-<text x="475.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >v2 Firefly 5种子 (α→1e-4, 8→16→8)</text>
-<rect x="710" y="436" width="14" height="12" fill="#0d9488" rx="2"/>
-<text x="730.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >v2 固定 α (21 dB 嵌入, 因果HPF)</text>
+<rect x="240" y="436" width="14" height="12" fill="#94a3b8" rx="2"/>
+<text x="260.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >初版基线 (α→1e-4, 8→4→8)</text>
+<rect x="470" y="436" width="14" height="12" fill="#f59e0b" rx="2"/>
+<text x="490.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >改进协议 5种子 (8→16→8)</text>
+<rect x="695" y="436" width="14" height="12" fill="#0d9488" rx="2"/>
+<text x="715.0" y="446.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#1f2937" text-anchor="start" >固定 21 dB 对照 (因果HPF)</text>
 <polygon points="75,459 81,465 75,471 69,465" fill="#dc2626"/>
 <text x="88.0" y="469.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#b91c1c" text-anchor="start" >红菱形：C 项采用零相位 Butterworth (filtfilt) 后的 SNR = 21.09 dB（消除因果相位失真）</text>
 </svg>
