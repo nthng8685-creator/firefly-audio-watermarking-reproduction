@@ -1,0 +1,174 @@
+{
+  "dataset": "musdb18",
+  "source": "https://zenodo.org/records/1117372",
+  "selection": "MUSDB18 test; three full-length songs, five audio streams each",
+  "seed": 37032,
+  "recordings": [
+    {
+      "file": "Juliet's Rescue - Heartbeats.stem.mp4",
+      "archive_member": "test/Juliet's Rescue - Heartbeats.stem.mp4",
+      "stream": 0,
+      "stem": "mixture",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 267.451995,
+      "sha256": "070645503d6c04c19991c5fc92fe5f580fe8bce98d8688444a68f6fcf82c1ce7"
+    },
+    {
+      "file": "Juliet's Rescue - Heartbeats.stem.mp4",
+      "archive_member": "test/Juliet's Rescue - Heartbeats.stem.mp4",
+      "stream": 1,
+      "stem": "drums",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 267.451995,
+      "sha256": "070645503d6c04c19991c5fc92fe5f580fe8bce98d8688444a68f6fcf82c1ce7"
+    },
+    {
+      "file": "Juliet's Rescue - Heartbeats.stem.mp4",
+      "archive_member": "test/Juliet's Rescue - Heartbeats.stem.mp4",
+      "stream": 2,
+      "stem": "bass",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 267.451995,
+      "sha256": "070645503d6c04c19991c5fc92fe5f580fe8bce98d8688444a68f6fcf82c1ce7"
+    },
+    {
+      "file": "Juliet's Rescue - Heartbeats.stem.mp4",
+      "archive_member": "test/Juliet's Rescue - Heartbeats.stem.mp4",
+      "stream": 3,
+      "stem": "other",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 267.451995,
+      "sha256": "070645503d6c04c19991c5fc92fe5f580fe8bce98d8688444a68f6fcf82c1ce7"
+    },
+    {
+      "file": "Juliet's Rescue - Heartbeats.stem.mp4",
+      "archive_member": "test/Juliet's Rescue - Heartbeats.stem.mp4",
+      "stream": 4,
+      "stem": "vocals",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 267.451995,
+      "sha256": "070645503d6c04c19991c5fc92fe5f580fe8bce98d8688444a68f6fcf82c1ce7"
+    },
+    {
+      "file": "Little Chicago's Finest - My Own.stem.mp4",
+      "archive_member": "test/Little Chicago's Finest - My Own.stem.mp4",
+      "stream": 0,
+      "stem": "mixture",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 281.411995,
+      "sha256": "2d7cbb8306e13f9176795d56412ccc205dcf8f776c33a9ab6ff6cf3138168a57"
+    },
+    {
+      "file": "Little Chicago's Finest - My Own.stem.mp4",
+      "archive_member": "test/Little Chicago's Finest - My Own.stem.mp4",
+      "stream": 1,
+      "stem": "drums",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 281.411995,
+      "sha256": "2d7cbb8306e13f9176795d56412ccc205dcf8f776c33a9ab6ff6cf3138168a57"
+    },
+    {
+      "file": "Little Chicago's Finest - My Own.stem.mp4",
+      "archive_member": "test/Little Chicago's Finest - My Own.stem.mp4",
+      "stream": 2,
+      "stem": "bass",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 281.411995,
+      "sha256": "2d7cbb8306e13f9176795d56412ccc205dcf8f776c33a9ab6ff6cf3138168a57"
+    },
+    {
+      "file": "Little Chicago's Finest - My Own.stem.mp4",
+      "archive_member": "test/Little Chicago's Finest - My Own.stem.mp4",
+      "stream": 3,
+      "stem": "other",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 281.411995,
+      "sha256": "2d7cbb8306e13f9176795d56412ccc205dcf8f776c33a9ab6ff6cf3138168a57"
+    },
+    {
+      "file": "Little Chicago's Finest - My Own.stem.mp4",
+      "archive_member": "test/Little Chicago's Finest - My Own.stem.mp4",
+      "stream": 4,
+      "stem": "vocals",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 281.411995,
+      "sha256": "2d7cbb8306e13f9176795d56412ccc205dcf8f776c33a9ab6ff6cf3138168a57"
+    },
+    {
+      "file": "Secretariat - Borderline.stem.mp4",
+      "archive_member": "test/Secretariat - Borderline.stem.mp4",
+      "stream": 0,
+      "stem": "mixture",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 286.646009,
+      "sha256": "da5b4924229145c0434983eff2977c1a8f23cc62e2584f536fdc002c761b9240"
+    },
+    {
+      "file": "Secretariat - Borderline.stem.mp4",
+      "archive_member": "test/Secretariat - Borderline.stem.mp4",
+      "stream": 1,
+      "stem": "drums",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 286.646009,
+      "sha256": "da5b4924229145c0434983eff2977c1a8f23cc62e2584f536fdc002c761b9240"
+    },
+    {
+      "file": "Secretariat - Borderline.stem.mp4",
+      "archive_member": "test/Secretariat - Borderline.stem.mp4",
+      "stream": 2,
+      "stem": "bass",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 286.646009,
+      "sha256": "da5b4924229145c0434983eff2977c1a8f23cc62e2584f536fdc002c761b9240"
+    },
+    {
+      "file": "Secretariat - Borderline.stem.mp4",
+      "archive_member": "test/Secretariat - Borderline.stem.mp4",
+      "stream": 3,
+      "stem": "other",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 286.646009,
+      "sha256": "da5b4924229145c0434983eff2977c1a8f23cc62e2584f536fdc002c761b9240"
+    },
+    {
+      "file": "Secretariat - Borderline.stem.mp4",
+      "archive_member": "test/Secretariat - Borderline.stem.mp4",
+      "stream": 4,
+      "stem": "vocals",
+      "rate_hz": 44100,
+      "channels": 2,
+      "codec": "aac",
+      "seconds": 286.646009,
+      "sha256": "da5b4924229145c0434983eff2977c1a8f23cc62e2584f536fdc002c761b9240"
+    }
+  ],
+  "mirror": "https://huggingface.co/datasets/artemisweb/MUSDB18/resolve/8b5c9fa0cdcdf0058e2c8bb347fdff1db45ce0c7"
+}

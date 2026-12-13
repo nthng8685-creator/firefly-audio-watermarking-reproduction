@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="480" viewBox="0 0 1040 480">
+<rect width="1040" height="480" fill="#ffffff"/>
+<text x="520.0" y="30.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="16" font-weight="bold" fill="#111827" text-anchor="middle" >图 4  关键失败机理剖析：BCH(511, 175) 46 比特悬崖与 FlippSample 交换区重叠</text>
+<text x="520.0" y="51.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" fill="#4b5563" text-anchor="middle" >左：NOIZEUS 帧重选下单个音频跨过 t=46 即触发约 12% BER 跳变；右：MUSDB18 独立分轨嵌入帧落入交换区并被静音段替换导致失败</text>
+<text x="285.5" y="80.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#111827" text-anchor="middle" >(a) NOIZEUS 21 dB 帧重选 Top-10 原始误码数 (BCH 上限 t=46)</text>
+<line x1="68" y1="402.0" x2="503" y2="402.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="406.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >0</text>
+<line x1="68" y1="350.3" x2="503" y2="350.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="354.3" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >10</text>
+<line x1="68" y1="298.7" x2="503" y2="298.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="302.7" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >20</text>
+<line x1="68" y1="247.0" x2="503" y2="247.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="251.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >30</text>
+<line x1="68" y1="195.3" x2="503" y2="195.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="199.3" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >40</text>
+<line x1="68" y1="143.7" x2="503" y2="143.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="147.7" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >50</text>
+<line x1="68" y1="92.0" x2="503" y2="92.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="60.0" y="96.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >60</text>
+<line x1="68" y1="92" x2="68" y2="402" stroke="#374151" stroke-width="1.2"/>
+<line x1="68" y1="402" x2="503" y2="402" stroke="#374151" stroke-width="1.2"/>
+<text x="20.0" y="247.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="11.5" font-weight="bold" fill="#1f2937" text-anchor="middle" transform="rotate(-90 20 247.0)">原始误码数 (bits / 511)</text>
+<rect x="68" y="92" width="435" height="72.3" fill="#fee2e2" opacity="0.45"/>
+<line x1="68" y1="164.3" x2="503" y2="164.3" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+<text x="497.0" y="158.3" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="bold" fill="#b91c1c" text-anchor="end" >BCH 纠错上限 t = 46 (超过即解码失败)</text>
+<rect x="74.2" y="138.5" width="14" height="263.5" fill="#2563eb" rx="1.5"/>
+<rect x="91.2" y="174.7" width="14" height="227.3" fill="#f59e0b" rx="1.5"/>
+<text x="93.2" y="133.5" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.5" font-weight="bold" fill="#1d4ed8" text-anchor="middle" >51 (sp08)</text>
+<rect x="110.2" y="176.7" width="76" height="17" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+<text x="148.2" y="188.7" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.2" font-weight="bold" fill="#b45309" text-anchor="middle" >44 (仅差2位)</text>
+<text x="89.8" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#1</text>
+<rect x="117.8" y="226.3" width="14" height="175.7" fill="#2563eb" rx="1.5"/>
+<rect x="134.8" y="236.7" width="14" height="165.3" fill="#f59e0b" rx="1.5"/>
+<text x="133.2" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#2</text>
+<rect x="161.2" y="252.2" width="14" height="149.8" fill="#2563eb" rx="1.5"/>
+<rect x="178.2" y="241.8" width="14" height="160.2" fill="#f59e0b" rx="1.5"/>
+<text x="176.8" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#3</text>
+<rect x="204.8" y="257.3" width="14" height="144.7" fill="#2563eb" rx="1.5"/>
+<rect x="221.8" y="247.0" width="14" height="155.0" fill="#f59e0b" rx="1.5"/>
+<text x="220.2" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#4</text>
+<rect x="248.2" y="257.3" width="14" height="144.7" fill="#2563eb" rx="1.5"/>
+<rect x="265.2" y="262.5" width="14" height="139.5" fill="#f59e0b" rx="1.5"/>
+<text x="263.8" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#5</text>
+<rect x="291.8" y="262.5" width="14" height="139.5" fill="#2563eb" rx="1.5"/>
+<rect x="308.8" y="272.8" width="14" height="129.2" fill="#f59e0b" rx="1.5"/>
+<text x="307.2" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#6</text>
+<rect x="335.2" y="262.5" width="14" height="139.5" fill="#2563eb" rx="1.5"/>
+<rect x="352.2" y="278.0" width="14" height="124.0" fill="#f59e0b" rx="1.5"/>
+<text x="350.8" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#7</text>
+<rect x="378.8" y="283.2" width="14" height="118.8" fill="#2563eb" rx="1.5"/>
+<rect x="395.8" y="293.5" width="14" height="108.5" fill="#f59e0b" rx="1.5"/>
+<text x="394.2" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#8</text>
+<rect x="422.2" y="293.5" width="14" height="108.5" fill="#2563eb" rx="1.5"/>
+<rect x="439.2" y="293.5" width="14" height="108.5" fill="#f59e0b" rx="1.5"/>
+<text x="437.8" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#9</text>
+<rect x="465.8" y="298.7" width="14" height="103.3" fill="#2563eb" rx="1.5"/>
+<rect x="482.8" y="298.7" width="14" height="103.3" fill="#f59e0b" rx="1.5"/>
+<text x="481.2" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#374151" text-anchor="middle" >#10</text>
+<text x="285.5" y="438.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#4b5563" text-anchor="middle" >按原始误码降序排列的 NOIZEUS 音频排名（共 30 条，展示前 10 条）</text>
+<rect x="80" y="450" width="12" height="10" fill="#2563eb" rx="1.5"/>
+<text x="97.0" y="459.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#1f2937" text-anchor="start" >HPF 50 Hz (1/30 越过悬崖)</text>
+<rect x="278" y="450" width="12" height="10" fill="#f59e0b" rx="1.5"/>
+<text x="295.0" y="459.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#1f2937" text-anchor="start" >Echo 50 ms 5% (最高 44/46)</text>
+<text x="792.5" y="80.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="12.5" font-weight="bold" fill="#111827" text-anchor="middle" >(b) MUSDB18 FlippSample 交换区重叠率 vs 存储模式 BER</text>
+<line x1="580" y1="402.0" x2="1005" y2="402.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="406.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >0%</text>
+<line x1="580" y1="357.7" x2="1005" y2="357.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="361.7" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >2%</text>
+<line x1="580" y1="313.4" x2="1005" y2="313.4" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="317.4" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >4%</text>
+<line x1="580" y1="269.1" x2="1005" y2="269.1" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="273.1" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >6%</text>
+<line x1="580" y1="224.9" x2="1005" y2="224.9" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="228.9" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >8%</text>
+<line x1="580" y1="180.6" x2="1005" y2="180.6" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="184.6" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >10%</text>
+<line x1="580" y1="136.3" x2="1005" y2="136.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="140.3" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >12%</text>
+<line x1="580" y1="92.0" x2="1005" y2="92.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="572.0" y="96.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="end" >14%</text>
+<line x1="580.0" y1="92" x2="580.0" y2="402" stroke="#f3f4f6" stroke-width="1"/>
+<text x="580.0" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="middle" >0%</text>
+<line x1="665.0" y1="92" x2="665.0" y2="402" stroke="#f3f4f6" stroke-width="1"/>
+<text x="665.0" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="middle" >20%</text>
+<line x1="750.0" y1="92" x2="750.0" y2="402" stroke="#f3f4f6" stroke-width="1"/>
+<text x="750.0" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="middle" >40%</text>
+<line x1="835.0" y1="92" x2="835.0" y2="402" stroke="#f3f4f6" stroke-width="1"/>
+<text x="835.0" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="middle" >60%</text>
+<line x1="920.0" y1="92" x2="920.0" y2="402" stroke="#f3f4f6" stroke-width="1"/>
+<text x="920.0" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="middle" >80%</text>
+<line x1="1005.0" y1="92" x2="1005.0" y2="402" stroke="#f3f4f6" stroke-width="1"/>
+<text x="1005.0" y="419.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="normal" fill="#4b5563" text-anchor="middle" >100%</text>
+<line x1="580" y1="92" x2="580" y2="402" stroke="#374151" stroke-width="1.2"/>
+<line x1="580" y1="402" x2="1005" y2="402" stroke="#374151" stroke-width="1.2"/>
+<text x="792.5" y="438.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#4b5563" text-anchor="middle" >嵌入帧落入 FlippSample 40% 交换区间的比例 (%)</text>
+<rect x="898.8" y="92" width="106.2" height="310" fill="#fef2f2" opacity="0.55"/>
+<line x1="898.8" y1="92" x2="898.8" y2="402" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="4,4"/>
+<text x="892.8" y="110.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10" font-weight="bold" fill="#b91c1c" text-anchor="end" >全部失败流均位于高重叠区 (≥79%)</text>
+<circle cx="1005.0" cy="397.0" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="806.1" cy="397.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="633.1" cy="397.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="919.1" cy="397.0" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1005.0" cy="239.6" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="995.0" y="243.6" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="end" >Juliet-vocals (7.3%)</text>
+<circle cx="638.1" cy="397.0" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="638.1" cy="389.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="638.1" cy="381.0" r="5.5" fill="#64748b" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1005.0" cy="389.0" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="988.9" cy="165.8" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="978.9" y="169.8" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="end" >Little-vocals (10.7%)</text>
+<circle cx="992.6" cy="397.0" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="1005.0" cy="195.3" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="995.0" y="199.3" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="end" >Secret-drums (9.3%)</text>
+<circle cx="1005.0" cy="136.3" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="995.0" y="140.3" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="end" >Secret-bass (12.0%)</text>
+<circle cx="1005.0" cy="381.0" r="5.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="916.0" cy="357.7" r="6.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="908.0" y="361.7" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b" text-anchor="end" >Secret-vocals (2.0%)</text>
+<circle cx="592" cy="455" r="5" fill="#dc2626"/>
+<text x="602.0" y="459.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#1f2937" text-anchor="start" >失败流 (全为 vocals/drums/bass 独立分轨)</text>
+<circle cx="848" cy="455" r="5" fill="#0d9488"/>
+<text x="858.0" y="459.0" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="10.5" font-weight="normal" fill="#1f2937" text-anchor="start" >BER=0% (含 mixture/other)</text>
+</svg>

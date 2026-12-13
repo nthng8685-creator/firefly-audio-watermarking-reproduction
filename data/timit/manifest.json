@@ -1,0 +1,228 @@
+{
+  "dataset": "timit",
+  "source": "https://huggingface.co/datasets/kimetsu/Timit/resolve/76dc6d02ccc4bdd30038ea55ddfd94971fd9887c/TIMIT.zip",
+  "selection": "TIMIT TEST; one SI/SX utterance per speaker from twenty speakers",
+  "seed": 37032,
+  "recordings": [
+    {
+      "file": "DR1-MDAB0-SI2299.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR1/MDAB0/SI2299.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.598438,
+      "sha256": "9e13d48b31c352f578de65608613be34897e325805192c1a569affb67d685a1e"
+    },
+    {
+      "file": "DR1-MSJS1-SI639.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR1/MSJS1/SI639.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.016,
+      "sha256": "120ade5ee243b714b209e2b71b5f98af1de12e978be7138a9e928be85623748f"
+    },
+    {
+      "file": "DR2-FCMR0-SI1735.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR2/FCMR0/SI1735.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.316813,
+      "sha256": "37649a59f99346d27b9622e3d460be58d208267267f795dd5f0f076298ca3e71"
+    },
+    {
+      "file": "DR2-MBJK0-SI2128.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR2/MBJK0/SI2128.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 4.678438,
+      "sha256": "f8101c5de289cb3911927eaa4ac0b6d9679e9c38acbf8e31a13afe4451ed784a"
+    },
+    {
+      "file": "DR2-MCEM0-SX228.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR2/MCEM0/SX228.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 1.913625,
+      "sha256": "e3025dc96988e36d5e6417ae88e710afb10a1d473c4d120829692c44587760b1"
+    },
+    {
+      "file": "DR2-MWEW0-SI1991.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR2/MWEW0/SI1991.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 4.025625,
+      "sha256": "353196a09a97b01b2ca3c43f04bff0040343fef104cd2d845ba2da57795973db"
+    },
+    {
+      "file": "DR3-MLNT0-SX372.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR3/MLNT0/SX372.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 3.110438,
+      "sha256": "4b797b2b32d5195b29e70a4c7f1782aca50bb1c9a472b1d3ebd6f35307fb40a9"
+    },
+    {
+      "file": "DR3-MTHC0-SX25.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR3/MTHC0/SX25.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.028812,
+      "sha256": "85d6420eab177a4d2414bcd2bb91fdc8c1deda1a8bad394ed1cc0c68ae9e2c41"
+    },
+    {
+      "file": "DR4-MBNS0-SI1850.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR4/MBNS0/SI1850.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 1.77925,
+      "sha256": "8eb605de8c4cf7ebb441638f4ed246cbd82d31db7535544e698006f00961f247"
+    },
+    {
+      "file": "DR4-MDRM0-SX203.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR4/MDRM0/SX203.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.48325,
+      "sha256": "84f252d9252c508d1914903369c2cd2e31a69da2522cc3b86f2a96832d5dc55e"
+    },
+    {
+      "file": "DR4-MJRF0-SI1114.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR4/MJRF0/SI1114.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 1.273625,
+      "sha256": "1f0c550eed20a4020803f8869a1c7cc5c31c4b0df4d859be68a3c68f3c845bfe"
+    },
+    {
+      "file": "DR5-FJSA0-SX29.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR5/FJSA0/SX29.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 3.104,
+      "sha256": "f8ad586bb60355725a903a54eea602820e4df1bb693d1c2e8d2f703fd6bf054e"
+    },
+    {
+      "file": "DR5-FMAH0-SX299.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR5/FMAH0/SX299.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 3.430438,
+      "sha256": "dd0ee6186e0cde6b75a6342f326327644db4381a74705c87cb22d8e6e4d156f5"
+    },
+    {
+      "file": "DR6-MJDH0-SI724.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR6/MJDH0/SI724.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.566438,
+      "sha256": "ae27a2c585e27ce4cf9a6e738439bfcfd22a46450eab6635e32ea2e0c72b1585"
+    },
+    {
+      "file": "DR6-MRJS0-SI1444.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR6/MRJS0/SI1444.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 4.121625,
+      "sha256": "0a0bf957328bcab896deef768a00ebcd475daeba80d1aab25b9d953071ff623a"
+    },
+    {
+      "file": "DR7-MKDR0-SX193.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR7/MKDR0/SX193.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 2.265625,
+      "sha256": "dd8a49f4bf0e8b6a06e508fdaf0f2fe9513dda9bb80a54657c0500e6be8772c3"
+    },
+    {
+      "file": "DR7-MNLS0-SI1610.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR7/MNLS0/SI1610.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 4.358437,
+      "sha256": "6a9974a2346fbe9d8d1cf4f4469e94065e8e5d188cfb813bbc6408168de85ff2"
+    },
+    {
+      "file": "DR8-FJSJ0-SX224.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR8/FJSJ0/SX224.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 1.856,
+      "sha256": "3127e7ac55fbf332881f6ee805f4e25afedfe0d291bfbed12fb00f44c01244c5"
+    },
+    {
+      "file": "DR8-FMLD0-SX385.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR8/FMLD0/SX385.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 1.90725,
+      "sha256": "18471a9943d24fc6d9c7d0076bb35681e87f7bf915a8045617e81e5bbc6e8f43"
+    },
+    {
+      "file": "DR8-MAJC0-SX25.wav",
+      "archive_member": "TIMIT/lisa/TIMIT/TEST/DR8/MAJC0/SX25.WAV",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "pcm_s16le",
+      "seconds": 1.945625,
+      "sha256": "9216faadc9b7da9607de1c676f9b15c3691680bf7790dc673da5f10c109cee38"
+    }
+  ]
+}

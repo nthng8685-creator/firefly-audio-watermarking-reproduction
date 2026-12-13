@@ -1,0 +1,57 @@
+[Scope note] This report documents the original v1 baseline run in results/primary/ only (single seed 37032, frame reselection, 8->4->8 kHz NOIZEUS resampling, 2-channel Firefly calibration). For the updated v2 runs (stored+reselect reporting, expanded calibration, 5-seed repetition, fixed-alpha SNR=21 dB comparison, and Flip Sample / HPF / Echo analyses), see RESULTS_V2.md and results/v2_firefly_multiseed/report.txt.
+
+Reproduction of Pai et al., Robust Frequency Domain Audio Watermarking based on Firefly Algorithm
+DOI 10.1007/s00034-026-03703-2
+
+Results
+
+The run completed 85 streams. It scheduled 1,290 trials and measured 1,190. The 100 unavailable trials requested a low-pass cutoff at or above the source's Nyquist frequency. All 85 clean trials gave BER 0 and NC 1.
+
+Across measured conditions, including the clean control, mean BER was zero in 8 of 13 NOIZEUS conditions, 12 of 14 LibriSpeech conditions, 10 of 14 TIMIT conditions, and 12 of 16 MUSDB18 conditions. The largest speech discrepancy was TIMIT requantization at 1.40% mean BER. NOIZEUS jitter gave 0.67% against the reported 0.73%.
+
+On MUSDB18, FlippSample gave 3.51% BER and 0.950 NC, RC Highpass gave 2.31% and 0.967, Smooth 1 gave 1.29% and 0.981, and Zero Cross gave 13.69% and 0.708. The paper reports zero BER and NC 1 for each. AddNoise 100, AddNoise 300, Exchange, and Stat1 reached zero BER and NC 1 in this run.
+
+The measured NOIZEUS Table 3 SNR relative to the cover ranged from 14.47 to 29.94 dB across the seven applicable conditions. The corresponding paper entries range from 17.16 to 21.13 dB. Per-recording clean embedding SNR and SNR after distortion are exported separately.
+
+Detection-key controls
+
+The detector recovered all 150 bits from 85 of 85 unwatermarked originals when given the corresponding embedding key. A second control replaced the observed singular values with the same arbitrary vector [4, 3, 2, 1] in every block and recovered every bit for 52 of 85 keys without reading audio in the detector. The key is derived from the SVD of S + alpha W, so it carries information about the payload. For small alpha, the original singular values can closely approximate those of the marked matrix, which lets Equation 25 recover the off-diagonal pattern from the key. The Firefly objective selected its minimum allowed alpha, 0.0001, for 78 of 85 streams. These controls limit what clean and attacked recovery can establish about the contribution of the embedded waveform.
+
+Outputs
+
+summary.csv aggregates BER, NC, SNR, frame matches, and BCH failures. per_recording.csv contains each trial. calibration.csv contains strength, SNR, and both detection-key controls. firefly_history.json contains optimization history by stream. table3_* through table7_* pair the measured results with the published entries. run.json records software versions, seeds, attack flags, and input digests.
+
+Protocol
+
+Data come from data/manifest.csv. NOIZEUS uses all 30 named utterances. LibriSpeech, TIMIT, and MUSDB18 use seeded selections because the paper omits the recording IDs. The music subset contains three full stereo songs with five streams each.
+
+The implementation follows Sections 3.1 and 3.2 and Equations 19–26. It uses 10 ms non-overlapping Hamming frames, STE and ZCC thresholds from the paper, 16-sample transform blocks, an orthonormal DCT-II, the paper's forward DHT normalization, and MATLAB column-major order when reshaping. The square 4×4 matrix receives twelve BCH bits in its off-diagonal entries. I divide by the Hamming window when reconstructing the marked samples. The default detector reselects voiced frames and thresholds the signed off-diagonal entries at their per-block arithmetic mean. The CSV files also include a diagnostic that uses stored embedding offsets. Appendix C describes an alternative spreading-vector detector without supplying the vectors or the second strength. This run follows the explicit SVD reconstruction in Section 3.2.
+
+The 150-bit payload is a reconstruction of Figure 4. I extracted the image from PDF page 12, converted it to grayscale, box-resized it to 15×10, and assigned a bit of 1 to pixels at or below 180 on an 8-bit grayscale. Encoding uses systematic BCH(511,175), zero padding from 150 to 175 message bits, and bounded-distance correction through 46 errors. On BCH failure the detector returns the received systematic bits, and the CSV records the failure separately.
+
+Firefly uses 10 candidates and 20 generations, the alpha range [0.0001, 0.1], the paper's 0.6/0.4 weights, and 0.01 Gaussian movement noise. I set gamma and beta0 to 1, clamp candidates to the stated range, and use Equation 29 clean-signal SNR in the objective. Calibration averages clean BER and one seeded noise test per stream. Speech uses measured-power 20 dB AWGN. Music uses uniform noise scaled to 300 PCM units. Evaluation uses independent speech noise seeds and the official StirMark for Audio 1.3.2 executable for music. Its AddNoise operation varies between invocations.
+
+Speech attacks use second-order Butterworth filters, FFmpeg resampling and LAME MP3, full-scale uniform requantization, and a seeded insertion or deletion per 100 samples for jitter. NOIZEUS resampling uses 8→4→8 kHz to preserve the original sampling rate. The 8 kHz, 128 kbps MP3 channel encodes at 16 kHz to make the requested bitrate available, then decodes to 8 kHz. Digital low-pass cutoffs at or above Nyquist are recorded as unavailable. SNR is left blank when an attack changes the signal length.
+
+Music embeds in the left channel. Both channels are converted to signed 16-bit stereo PCM before input to the official StirMark executable, including the Nothing control. Extraction uses the attacked left channel. The software command and flags are in run.json. The benchmark uses the paper's AddNoise and AddBrumm values and the executable's defaults for unspecified parameters. The published names are mapped to the official commands, including FlippSample, which swaps sample groups.
+
+The comparison values in Tables 5 and 7 are taken from the paper. Table 7 leaves the comparator BER units as published and gives measured BER as both a fraction and a percent. Table 3 gives SNR relative to the cover and SNR relative to the clean watermarked audio so the reference is explicit.
+
+Re-run from the project directory
+
+  conda env create -f environment.yml
+  conda run -n audio-reproduction python fetch_stirmark.py
+  OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 conda run --no-capture-output -n audio-reproduction python -m fireflywm.benchmark --workers 6 --output results/primary
+
+The runner also uses system FFmpeg and ffprobe with libmp3lame. The separate WAV example in results/example uses alpha 0.01 to demonstrate embedding, saving, and extraction.
+
+Sources
+https://doi.org/10.1007/s00034-026-03703-2
+https://sourceforge.net/projects/stirmark/files/latest/download
+https://www.mathworks.com/help/comm/ref/gf.html
+
+Table 3 D supplement
+
+A separate run on all 30 NOIZEUS files reused the primary alpha values. It upsampled the watermarked signal from 8 to 16 kHz, applied a causal second-order Butterworth low-pass at 4 kHz, then downsampled to 8 kHz. This gave 10.58 dB mean SNR relative to the cover and 10.58 dB relative to the watermarked signal. The same resampling round trip without the low-pass gave 54.29 dB and 55.24 dB, respectively. The paper reports 20.64 dB and does not specify how it handled the Nyquist cutoff. The supplement is available in results/table3_lpf_supplement.
+
+  conda run -n audio-reproduction python -m fireflywm.table3_lpf

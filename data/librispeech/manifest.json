@@ -1,0 +1,228 @@
+{
+  "dataset": "librispeech",
+  "source": "https://www.openslr.org/12/",
+  "selection": "OpenSLR test-clean; two utterances per speaker from ten speakers",
+  "seed": 37032,
+  "recordings": [
+    {
+      "file": "3575-170457-0027.flac",
+      "archive_member": "LibriSpeech/test-clean/3575/170457/3575-170457-0027.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 4.58,
+      "sha256": "3ed3fecfe9704df156f249291366e1873a25427efe131304be9e147dce150eb7"
+    },
+    {
+      "file": "3575-170457-0047.flac",
+      "archive_member": "LibriSpeech/test-clean/3575/170457/3575-170457-0047.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 6.525,
+      "sha256": "1686c766321471676555f3555176237ae91a78761d9fe37b96bf47dc9e94641b"
+    },
+    {
+      "file": "3729-6852-0004.flac",
+      "archive_member": "LibriSpeech/test-clean/3729/6852/3729-6852-0004.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 16.46,
+      "sha256": "a28527b341e53b0ec63f5ad3666343c7138c1468ee1ea81a9b101bae3e4e490d"
+    },
+    {
+      "file": "3729-6852-0013.flac",
+      "archive_member": "LibriSpeech/test-clean/3729/6852/3729-6852-0013.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 3.3,
+      "sha256": "561903c4730b81ecfc0cfc0f573ba827753a2b66d888235b7fe5d1201ffadd4f"
+    },
+    {
+      "file": "4077-13751-0004.flac",
+      "archive_member": "LibriSpeech/test-clean/4077/13751/4077-13751-0004.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 16.68,
+      "sha256": "24198e20b0b3ca364b27ecce2e1719b5656b6604e1d56c8aff958178ac11ca20"
+    },
+    {
+      "file": "4077-13751-0018.flac",
+      "archive_member": "LibriSpeech/test-clean/4077/13751/4077-13751-0018.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 26.115,
+      "sha256": "42a94986f45a27583defe1f79c2480803ef44597c93cf24763459f47835d2438"
+    },
+    {
+      "file": "4446-2271-0004.flac",
+      "archive_member": "LibriSpeech/test-clean/4446/2271/4446-2271-0004.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 12.01,
+      "sha256": "1aba42a9dabce81eaad32bc6625668d8b3a2a3ba374f36a835a61500848ed7b5"
+    },
+    {
+      "file": "4446-2275-0028.flac",
+      "archive_member": "LibriSpeech/test-clean/4446/2275/4446-2275-0028.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 3.575,
+      "sha256": "0f4fe3c997322632ff53ff233352a59437f2e961bf50dc820400a54a8f8295b1"
+    },
+    {
+      "file": "4507-16021-0036.flac",
+      "archive_member": "LibriSpeech/test-clean/4507/16021/4507-16021-0036.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 5.435,
+      "sha256": "156f4e84e7688c4d529feee6666dea4ed165b603cd3058f50647f6ae12a48d44"
+    },
+    {
+      "file": "4507-16021-0055.flac",
+      "archive_member": "LibriSpeech/test-clean/4507/16021/4507-16021-0055.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 7.225,
+      "sha256": "652b778bc8c9117ea0b69e5bad0f24b203f8adcf51175eac8f2f79581b9ddbf4"
+    },
+    {
+      "file": "4992-23283-0006.flac",
+      "archive_member": "LibriSpeech/test-clean/4992/23283/4992-23283-0006.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 2.965,
+      "sha256": "22f8b31444e07e847393143744087339ce007f2999f5433f8c48325b1811ac1d"
+    },
+    {
+      "file": "4992-23283-0009.flac",
+      "archive_member": "LibriSpeech/test-clean/4992/23283/4992-23283-0009.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 8.395,
+      "sha256": "90ec6da03f244e3c9ae0406b2193ae415755ffdbf33888540e9b45281d012c01"
+    },
+    {
+      "file": "5683-32865-0010.flac",
+      "archive_member": "LibriSpeech/test-clean/5683/32865/5683-32865-0010.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 6.335,
+      "sha256": "0a2f87735b8561e3dc25017a333f17d4ecdc832974d39776a923edf51490c3f2"
+    },
+    {
+      "file": "5683-32866-0018.flac",
+      "archive_member": "LibriSpeech/test-clean/5683/32866/5683-32866-0018.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 5.455,
+      "sha256": "e549a1c3566e836c03adab0d43dfbe021fd85120ef9447f62ade5e563a23cf85"
+    },
+    {
+      "file": "7176-88083-0012.flac",
+      "archive_member": "LibriSpeech/test-clean/7176/88083/7176-88083-0012.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 5.045,
+      "sha256": "a430f86b6dc5a5f09dddda4cc5aff2364cfb370a58081a5a05bc8735d9ab79ec"
+    },
+    {
+      "file": "7176-92135-0031.flac",
+      "archive_member": "LibriSpeech/test-clean/7176/92135/7176-92135-0031.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 9.64,
+      "sha256": "7813863cc92a119121e904a3ec694b09869384dc3a0d0325fa8f3433d0568f05"
+    },
+    {
+      "file": "7729-102255-0004.flac",
+      "archive_member": "LibriSpeech/test-clean/7729/102255/7729-102255-0004.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 20.155,
+      "sha256": "14aa344b669ee4dff240148b513f5ed82dae88e5f86067bcdee8594046313102"
+    },
+    {
+      "file": "7729-102255-0022.flac",
+      "archive_member": "LibriSpeech/test-clean/7729/102255/7729-102255-0022.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 11.795,
+      "sha256": "0b61824b25074e5b2c296d9deff154848c0e334c0ff22f1e8949ca55a512c5ee"
+    },
+    {
+      "file": "8230-279154-0001.flac",
+      "archive_member": "LibriSpeech/test-clean/8230/279154/8230-279154-0001.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 17.38,
+      "sha256": "7ee6c3c0a955798b7f90d357a123c87ad1b226ac94ee1549f96930568f4ed29f"
+    },
+    {
+      "file": "8230-279154-0019.flac",
+      "archive_member": "LibriSpeech/test-clean/8230/279154/8230-279154-0019.flac",
+      "stream": 0,
+      "stem": null,
+      "rate_hz": 16000,
+      "channels": 1,
+      "codec": "flac",
+      "seconds": 18.145,
+      "sha256": "87abf49b5ab0ba4e00e2e096a0b548e86dc41e4d6a0a1f1822b553e27181fd7b"
+    }
+  ]
+}

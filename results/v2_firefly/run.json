@@ -1,0 +1,123 @@
+{
+  "manifest": "data/manifest.csv",
+  "watermark": "assets/watermark.txt",
+  "seed": 37032,
+  "manifest_sha256": "35b4f838e02f6f08d69f56b523dc45578d6f7e6793b6985ee199eccf71904096",
+  "watermark_sha256": "c851803db796e0e857ca3bf42f8f2c6040e989961e323d5a43977e9a5c266d19",
+  "population": 10,
+  "generations": 20,
+  "gamma": 1,
+  "beta0": 1,
+  "selection": "stored",
+  "threshold": "block",
+  "alpha_mode": "firefly",
+  "target_snr_db": 21.0,
+  "speech_calibration_attacks": [
+    "clean",
+    "AWGN 20 dB",
+    "C",
+    "B",
+    "L",
+    "M"
+  ],
+  "music_calibration_attacks": [
+    "clean",
+    "AddNoise 300 (affine)",
+    "O",
+    "H",
+    "J"
+  ],
+  "attempted_streams": 85,
+  "successful_streams": 85,
+  "failures": [],
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "stirmark": {
+    "path": "/home/fengyixiao/miniconda3/envs/audio-reproduction/bin/smfa2",
+    "sha256": "0d1dab4bcca6a48e7dac5853030fca0f26fdd24126e14fb137316391cd6fb8da",
+    "attacks": {
+      "0": [
+        "--Nothing"
+      ],
+      "A": [
+        "--FlippSample",
+        "10000",
+        "2000",
+        "6000"
+      ],
+      "B": [
+        "--LSBZero"
+      ],
+      "C": [
+        "--Invert"
+      ],
+      "D": [
+        "--AddNoise",
+        "100"
+      ],
+      "E": [
+        "--AddNoise",
+        "300"
+      ],
+      "F": [
+        "--AddBrumm",
+        "100",
+        "50"
+      ],
+      "G": [
+        "--AddBrumm",
+        "10",
+        "100"
+      ],
+      "H": [
+        "--RC_HighPass",
+        "150"
+      ],
+      "I": [
+        "--RC_LowPass",
+        "15000"
+      ],
+      "J": [
+        "--Smooth"
+      ],
+      "K": [
+        "--Smooth2"
+      ],
+      "L": [
+        "--Exchange"
+      ],
+      "M": [
+        "--Stat1"
+      ],
+      "N": [
+        "--FFT_Invert",
+        "1024"
+      ],
+      "O": [
+        "--ZeroCross",
+        "1000"
+      ],
+      "A2": [
+        "--BitChanger",
+        "1",
+        "99.99"
+      ],
+      "O2": [
+        "--ZeroCross",
+        "300"
+      ]
+    }
+  },
+  "calibration_attacks": {
+    "speech": [
+      "clean",
+      "seeded measured-power 20 dB AWGN"
+    ],
+    "music": [
+      "clean",
+      "seeded uniform noise at 300 PCM units"
+    ]
+  }
+}

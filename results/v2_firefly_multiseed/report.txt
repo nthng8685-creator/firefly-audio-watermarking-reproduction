@@ -1,0 +1,44 @@
+Reproduction of Pai et al., Robust Frequency Domain Audio Watermarking based on Firefly Algorithm
+DOI 10.1007/s00034-026-03703-2
+v2 Multi-Seed Summary (5 seeds: 37032, 37033, 37034, 37035, 37036)
+
+Directory Index (canonical result sets)
+- results/primary/              Original v1 baseline (seed 37032, frame reselection). Preserved unchanged.
+- results/v2_firefly/           v2 Firefly run (seed 37032, stored primary + reselect diagnostic).
+- results/v2_firefly_multiseed/seeds/ Four additional independent seeds (37033..37036) of v2 Firefly.
+- results/v2_firefly_multiseed/ Aggregated 5-seed statistics (summary_5seeds.csv and this report).
+- results/v2_fixed_snr21/       Fixed-alpha run targeting 21 dB embedding SNR (capped at alpha = 0.1).
+- results/table3_lpf_supplement/ Separate 8->16->8 kHz 4 kHz LPF supplement for Table 3 D.
+- RESULTS_V2.md                 Full comparison tables and findings (recommended entry point).
+- DIAGNOSIS.md                  Root-cause diagnostic analysis of v1 discrepancies.
+
+5-Seed Firefly Results (85 streams x 5 seeds = 425 stream runs, 6,600 trials)
+
+Calibration stability (mean ± SD across 5 seeds):
+- NOIZEUS (30 streams):     26.4 ± 0.5 at alpha floor (0.0001), clean SNR 67.03 ± 0.76 dB
+- LibriSpeech (20 streams): 19.6 ± 0.5 at alpha floor, clean SNR 79.31 ± 0.71 dB
+- TIMIT (20 streams):       18.8 ± 0.8 at alpha floor, clean SNR 61.80 ± 0.68 dB
+- MUSDB18 (15 streams):      7.0 ± 0.0 at alpha floor, mean alpha 0.01547 ± 0.00008, clean SNR 75.74 ± 0.05 dB
+- Detection-key control (unwatermarked cover): 0/70 speech failures across all 5 seeds; 2.0 ± 0.0 / 15 music failures.
+
+BER across 5 seeds (primary stored-offset mode / reselect mode; mean ± SD across seeds):
+- Zero mean BER across all 5 seeds (excluding supplementary A2/O2):
+  * Stored mode:   NOIZEUS 12/13, LibriSpeech 13/14, TIMIT 12/14, MUSDB18 15/16.
+  * Reselect mode: NOIZEUS 8/13, LibriSpeech 10/14, TIMIT 8/14, MUSDB18 12/16.
+- Non-zero conditions in stored mode:
+  * NOIZEUS Jitter (L):      0.77 ± 0.49% (seeds: 0.73, 0.87, 1.36, 0.91, 0.00%; paper: 0.73 ± 2.8%)
+  * LibriSpeech Jitter (L):  0.39 ± 0.23% (paper: 0%)
+  * TIMIT Jitter (L):        0.05 ± 0.06% (paper: 0%)
+  * TIMIT Requantization (B):0.11 ± 0.25% (0% in 4/5 seeds; reselect: 1.41 ± 0.03%; paper: 0%)
+  * MUSDB18 Flip Sample (A): 2.76 ± 0.00% (reselect: 4.36 ± 0.02%; paper: 0%)
+- All other MUSDB18 StirMark attacks (including RC Highpass, Smooth 1, Zero Cross 1000, and supplementary BitChanger A2 and Zero Cross 300 O2) achieved 0.00 ± 0.00% BER and 1.000 NC in stored mode across all 5 seeds.
+
+Resolution of Remaining Discrepancies
+
+1. MUSDB18 Flip Sample (Attack A):
+   Official StirMark for Audio (Steinebach et al. [42], Lang et al., smfa2 v1.3.2) defines FlippSample as periodic block swapping (default 10000 2000 6000: swaps 2,000 samples every 10,000 samples at distance 6,000), NOT bit flipping. Pai et al.'s Table 2 describes Flip Sample as "flipping selected bits of audio samples" (which instead matches StirMark's BitChanger; Table 2 similarly swaps RC Highpass/Lowpass descriptions).
+   Under official FlippSample (10000 2000 6000), the paper's 0% BER is NOT reproduced (2.76 ± 0.00% stored, 4.36 ± 0.02% reselect across 5 seeds). Mechanism: when the embedded 20 ms window in isolated MUSDB18 stems (vocals/drums/bass) falls inside the 40% swapped regions [0,2000) or [6000,8000) mod 10000, it is replaced by silent stretches 6,000 samples away (singular values [0,0,0,0]), breaking even key-assisted Eq. 25 decoding. Under BitChanger (A2, matching Table 2 text), BER is 0.00 ± 0.00%.
+
+2. NOIZEUS HPF (50 Hz, Attack C) and Echo (50 ms, 5%, Attack M):
+   - HPF Table 3 SNR: Using zero-phase filtering (filtfilt, standard in MATLAB) instead of causal sosfilt eliminates phase-shift MSE and raises NOIZEUS HPF SNR at 21 dB embedding strength from 15.93 dB to 21.09 dB, matching the paper's 20.55 dB (completing Table 3 alignment across all applicable attacks).
+   - HPF & Echo Table 4 BER: The paper's 0.40 ± 2.19% (HPF) and 0.84 ± 3.22% (Echo) correspond algebraically to 1/30 and ~2/30 NOIZEUS files crossing the 46-bit BCH(511,175) failure cliff (~12% BER per failed file). In stored mode both are 0.00% across all tested filter/echo variants. In reselect mode at 21 dB, zero-phase HPF gives 0.20 ± 1.10% (1/30 file fails), causal HPF gives 0.33 ± 1.83% (1/30 file fails), and Echo (50 ms, 5%) pushes sp08.wav to 44/46 raw bit errors (2 bits below BCH failure; 5-seed Firefly reselect occasionally fails at 0.06 ± 0.13%). Thus these small non-zero entries are explained by BCH cliff sensitivity under frame reselection rather than a systematic algorithm mismatch.
